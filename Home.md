@@ -1,3 +1,6 @@
+The following pages give information on DSA_XENGINE's build system and dependencies
+
+
 ## Building DSA_XENGINE
 
 The build system uses CMake for the newer code but the `Makefile` in the legacy directory is still available. If you do not have Make installed on your system you can download it from [this page](https://cmake.org/download/). DSA_XENGINE requires CMake 3.18 or later. Ensure you have a compatible version of CMake via the command:
